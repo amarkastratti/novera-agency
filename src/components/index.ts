@@ -1,0 +1,11 @@
+export { default as Navigation } from './Navigation';
+export { default as Hero } from './Hero';
+export { default as Services } from './Services';
+export { default as WhyWhiteLabel } from './WhyWhiteLabel';
+export { default as Process } from './Process';
+export { default as Portfolio } from './Portfolio';
+export { default as Testimonials } from './Testimonials';
+export { default as CTA } from './CTA';
+export { default as Footer } from './Footer';
+export { default as CustomCursor } from './CustomCursor';
+export { default as SmoothScroll } from './SmoothScroll';
